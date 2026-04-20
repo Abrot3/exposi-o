@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invenções da Hungria | O Legado</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div id="loader" class="loader-container">
+        <div class="loader-spinner">
+            <div class="spinner-ring blue"></div>
+            <div class="spinner-ring purple"></div>
+            <div class="spinner-ring green"></div>
+            <i data-lucide="box" class="loader-icon"></i>
+        </div>
+        <div class="loader-text">Carregando Legado...</div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar hidden-init fade-down">
+        <div class="nav-container glass">
+            <div class="logo">
+                <div class="logo-icon"><span>H</span></div>
+                <span class="logo-text">HUNGARY<span class="text-neon-blue">.</span></span>
+            </div>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li class="active-blue"><a href="#invencoes">Invenções</a></li>
+                <li class="active-purple"><a href="#cubo">O Cubo</a></li>
+            </ul>
+            <button class="btn-explore">Explorar</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-stardust"></div>
+
+        <div class="hero-content">
+            <div class="badge hidden-init scale-up">
+                <i data-lucide="sparkles" class="icon-sparkle"></i>
+                <span class="badge-text">O Berço de Grandes Invenções</span>
+            </div>
+
+            <h1 class="main-title hidden-init slide-up">
+                O Legado da <br>
+                <span class="gradient-text">Hungria</span>
+            </h1>
+
+            <p class="hero-desc hidden-init slide-up delay-2">
+                Do formato genial do Cubo Mágico à revolução da caneta esferográfica.
+                Mergulhe na mente brilhante de inventores húngaros que mudaram o mundo.
+            </p>
+
+
+            </button>
+        </div>
+        </div>
+
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-header hidden-init fade-up">
+                <h2>Pequeno País, <span class="text-neon-blue text-glow">Impacto Gigante</span></h2>
+                <p>Localizada no coração da Europa, a Hungria é o berço de algumas das patentes e descobertas mais
+                    importantes dos últimos séculos. Com uma longa tradição de excelência científica e mentes criativas
+                    que ultrapassam as fronteiras, os húngaros moldaram para sempre a tecnologia, a ciência e o
+                    entretenimento global.</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card glass hidden-init fade-up">
+                    <h3 class="stat-number">13+</h3>
+                    <p class="stat-desc">Prêmios Nobel conquistados por mentes húngaras</p>
+                </div>
+                <div class="stat-card glass hidden-init fade-up delay-1">
+                    <h3 class="stat-number">1000+</h3>
+                    <p class="stat-desc">Patentes que mudaram indústrias inteiras</p>
+                </div>
+                <div class="stat-card glass hidden-init fade-up delay-2">
+                    <h3 class="stat-number">Global</h3>
+                    <p class="stat-desc">Impacto desde a medicina às viagens espaciais</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventions Section -->
+    <section id="invencoes" class="inventions">
+        <div class="container">
+            <div class="section-header hidden-init fade-in">
+                <span class="subtitle-purple">Gênios Húngaros</span>
+                <h2>Relíquias do Dia a Dia</h2>
+            </div>
+
+            <div class="inventions-grid">
+                <!-- Pen -->
+                <div class="glass-card glow-blue hidden-init slide-up">
+                    <div class="card-top-bar">
+                        <div class="icon-wrapper"><i data-lucide="pen-tool" class="text-neon-blue"></i></div>
+                        <img src="https://cultura.avancada.info/images/biro-tollal.png" alt="László Bíró"
+                            class="inventor-avatar border-blue"
+                            onerror="this.src='https://ui-avatars.com/api/?name=László+Bíró&background=000&color=00f0ff'">
+                    </div>
+                    <h3>Caneta Esferográfica</h3>
+                    <p class="inventor">László Bíró (1938)</p>
+                    <p class="desc">Revolucionou a forma como escrevemos, substituindo as antigas canetas-tinteiro que
+                        vazavam ou borravam por uma esfera de metal super precisa que distribui tinta de forma limpa e
+                        contínua.</p>
+                </div>
+                <!-- Vitamin C -->
+                <div class="glass-card glow-green hidden-init slide-up delay-1">
+                    <div class="card-top-bar">
+                        <div class="icon-wrapper"><i data-lucide="beaker" class="text-neon-green"></i></div>
+                        <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcT8aPE2iv8SaFcRKCGNoC9GLYvqMvS21guGBbF71rP4QZeDvJsTVxDA3q3Tj1HsGSWoIvs7FYBiaFSTWlM"
+                            alt="Albert Szent-Györgyi" class="inventor-avatar border-green"
+                            onerror="this.src='https://ui-avatars.com/api/?name=Albert+Szent-Györgyi&background=000&color=00ff66'">
+                    </div>
+                    <h3>Vitamina C</h3>
+                    <p class="inventor">Albert Szent-Györgyi (1932)</p>
+                    <p class="desc">Isolou a Vitamina C pela primeira vez no mundo, descobrindo o ácido ascórbico a
+                        partir da tradicional páprica húngara, descoberta que lhe rendeu o Prêmio Nobel de Medicina.</p>
+                </div>
+                <!-- Match -->
+                <div class="glass-card glow-purple hidden-init slide-up delay-2">
+                    <div class="card-top-bar">
+                        <div class="icon-wrapper"><i data-lucide="flame" class="text-neon-purple"></i></div>
+                        <img src="https://www.mozaweb.com/mozaLibrary/58/81/00000008158/k7_039_1_thumb.jpg"
+                            alt="János Irinyi" class="inventor-avatar border-purple"
+                            onerror="this.src='https://ui-avatars.com/api/?name=János+Irinyi&background=000&color=b026ff'">
+                    </div>
+                    <h3>Fósforo de Segurança</h3>
+                    <p class="inventor">János Irinyi (1836)</p>
+                    <p class="desc">Invenção do fósforo silencioso e seguro, misturando fósforo com dióxido de chumbo e
+                        substituindo os materiais perigosos usados anteriormente na humanidade.</p>
+                </div>
+                <!-- Soda -->
+                <div class="glass-card glow-blue hidden-init slide-up">
+                    <div class="card-top-bar">
+                        <div class="icon-wrapper"><i data-lucide="wine" class="text-neon-blue"></i></div>
+                        <img src="https://cdn.prod.website-files.com/628fb4acbef97ebb7fea44f2/66b5e37fbc01a76390783527_66b5e3610ba222c00c17ead9_512b3f96bf422b514f9e2f5caa549982.jpeg"
+                            alt="Ányos Jedlik" class="inventor-avatar border-blue"
+                            onerror="this.src='https://ui-avatars.com/api/?name=Ányos+Jedlik&background=000&color=00f0ff'">
+                    </div>
+                    <h3>Água Carbonatada</h3>
+                    <p class="inventor">Ányos Jedlik (1826)</p>
+                    <p class="desc">Além de criar o primeiro motor elétrico rudimentar, ele inventou a máquina que
+                        produzia água com gás de forma artificial, mudando a indústria de bebidas.</p>
+                </div>
+                <!-- Train -->
+                <div class="glass-card glow-purple hidden-init slide-up delay-1">
+                    <div class="card-top-bar">
+                        <div class="icon-wrapper"><i data-lucide="train" class="text-neon-purple"></i></div>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPyOLf1vM9L_PT67zccQKHM6sDN8Z-fsaVlQ&s"
+                            alt="Kálmán Kandó" class="inventor-avatar border-purple"
+                            onerror="this.src='https://ui-avatars.com/api/?name=Kálmán+Kandó&background=000&color=b026ff'">
+                    </div>
+                    <h3>Locomotiva Elétrica</h3>
+                    <p class="inventor">Kálmán Kandó (1894)</p>
+                    <p class="desc">Considerado o 'Pai do Trem Elétrico', Kandó desenvolveu o primeiro sistema de
+                        eletrificação ferroviária do mundo utilizando alta voltagem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rubik Section -->
+    <section id="cubo" class="rubik">
+        <div class="rubik-bg-glow"></div>
+        <div class="container relative">
+            <div class="section-header hidden-init fade-up">
+                <span class="subtitle-blue">O Ícone Global</span>
+                <h2 class="massive-title">O Cubo <span class="gradient-blue-purple text-glow">Mágico</span></h2>
+                <p class="max-w-desc">Inventado em 1974 por Ernő Rubik, um professor de arquitetura húngaro,
+                    inicialmente chamado de "Cubo Mágico". Era apenas uma ferramenta de ensino para geometria 3D, e
+                    virou um fenômeno mundial.</p>
+            </div>
+
+            <div class="rubik-layout">
+                <!-- 3D Canvas -->
+                <div class="rubik-canvas-container glass hidden-init scale-up">
+                    <div class="canvas-tag">
+                        <div class="pulse-dot"></div>
+                        <span>Interativo (Arraste para girar livremente)</span>
+                    </div>
+                    <div id="canvas-3d"></div>
+                </div>
+
+                <!-- Info Cards -->
+                <div class="rubik-info">
+                    <div class="glass-card glow-blue hidden-init slide-right">
+                        <h3>Método de Camadas (O Caminho)</h3>
+                        <p class="desc">A forma mais famosa de resolvê-lo é o método das camadas (Layer-by-Layer):</p>
+                        <ul class="method-list">
+                            <li><strong>Cruz Branca:</strong> Alinhar peças de borda com centros.</li>
+                            <li><strong>Cantos Brancos:</strong> Completar a face e camada inferior.</li>
+                            <li><strong>Camada Média:</strong> Inserir as peças nas bordas intermediárias.</li>
+                            <li><strong>OLL:</strong> Orientar a última camada para ficar amarela.</li>
+                            <li><strong>PLL:</strong> Permutar as posições corretas das peças.</li>
+                        </ul>
+                        <p class="italic-info">Outros métodos avançados: CFOP (Fridrich), Roux e ZZ.</p>
+                    </div>
+
+                    <div class="glass-card glow-purple hidden-init slide-right delay-1">
+                        <div class="flex-title">
+                            <i data-lucide="trophy" class="text-neon-purple"></i>
+                            <h3>Recordes e Impacto</h3>
+                        </div>
+
+                        <div class="records-grid">
+                            <div class="record-box">
+                                <span>Mundial (3x3)</span>
+                                <div class="counter text-neon-blue text-glow" data-target="3.13" data-suffix="s">0s
+                                </div>
+                                <small>Max Park (2023)</small>
+                            </div>
+                            <div class="record-box">
+                                <span class="gray">Média Pro</span>
+                                <div class="counter" data-target="6.50" data-suffix="s">0s</div>
+                                <small>Competições globais</small>
+                            </div>
+                            <div class="record-box col-span-2">
+                                <span class="purple-label">Combinações Possíveis</span>
+                                <div class="counter-static">
+                                    43 <span class="text-neon-purple">Quintilhões</span>
+                                </div>
+                                <small>Exatos 43.252.003.274.489.856.000 estados</small>
+                            </div>
+                        </div>
+
+                        <div class="progress-section">
+                            <h4>Evolução do Tempo de Resolução</h4>
+
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-labels">
+                                    <span>Iniciante Médio (~60s)</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill gray-fill" data-width="100%"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-labels">
+                                    <span>Speedcuber Pró (~6s)</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill purple-fill" data-width="20%"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-labels">
+                                    <span class="text-neon-blue text-glow">Recorde Mundial (3.13s)</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill blue-fill" data-width="8%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header hidden-init fade-up">
+                <span class="subtitle-blue">Tour Virtual</span>
+                <h2>Mapa da Inovação</h2>
+                <p>Navegue pelo mapa para descobrir onde os monumentos icônicos por onde a história húngara foi escrita.
+                    Clique nos marcadores azuis para explorar cada local.</p>
+            </div>
+
+            <div class="interactive-layout hidden-init scale-up">
+                <!-- Map Container -->
+                <div class="map-container glass" id="map-3d-parent">
+                    <div id="map-canvas-3d"></div>
+                    
+                    <!-- Camada de Mapa 2D (Real 2D) -->
+                    <div id="map-2d-layer" class="hidden">
+                        <div id="country-view" class="map-view hidden">
+                            <div id="europe-map-container" class="pan-zoom-container">
+                                <div id="europe-pannable-content">
+                                    <img src="Europa.jpg" alt="Mapa da Europa" id="europe-img">
+                                    <div class="pin europe-pin" data-target="CITY" style="top: 61.5%; left: 74.2%;">
+                                        <div class="pin-core"></div>
+                                        <div class="pin-ring"></div>
+                                        <span class="pin-label">Budapeste</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="city-view" class="map-view hidden">
+                            <img src="Budapeste.png" alt="Mapa de Budapeste">
+                            <!-- Pins de Budapeste remapeados na imagem -->
+                            <div class="pin city-pin" data-index="0" style="top: 75%; left: 65%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Parlamento</span>
+                            </div>
+                            <div class="pin city-pin" data-index="1" style="top: 48%; left: 46%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Ponte das Correntes</span>
+                            </div>
+                            <div class="pin city-pin" data-index="2" style="top: 35%; left: 25%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Castelo de Buda</span>
+                            </div>
+                            <div class="pin city-pin" data-index="3" style="top: 15%; left: 78%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Bastião dos Pescadores</span>
+                            </div>
+                            <div class="pin city-pin" data-index="4" style="top: 45%; left: 75%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Avenida Andrássy</span>
+                            </div>
+                            <div class="pin city-pin" data-index="6" style="top: 55%; left: 15%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Colina Gellért</span>
+                            </div>
+                            <div class="pin city-pin" data-index="8" style="top: 25%; left: 55%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Mercado Central</span>
+                            </div>
+                            <div class="pin city-pin" data-index="10" style="top: 85%; left: 15%;">
+                                <div class="pin-core"></div><div class="pin-ring"></div>
+                                <span class="pin-label">Citadella</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-overlay-ui">
+                        <button id="map-back-btn" class="glass-btn hidden">
+                            <i data-lucide="arrow-left"></i>
+                            <span>Nível Anterior</span>
+                        </button>
+                        <div class="map-hint">
+                            <i data-lucide="mouse-pointer-2"></i>
+                            <span>Arraste para explorar</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info Panel -->
+                <div class="map-panel glass">
+                    <div class="panel-image-wrapper">
+                        <img id="panel-img"
+                            src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/5a/cc/7f/caption.jpg?w=1200&h=-1&s=1"
+                            alt="Parlamento de Budapeste">
+                        <div class="panel-overlay"></div>
+                    </div>
+                    <div class="panel-info">
+                        <h3 id="panel-title" class="text-glow text-neon-blue">Parlamento de Budapeste</h3>
+                        <p id="panel-desc" class="desc">A sede da Assembleia Nacional da Hungria, um edifício majestoso
+                            de estilo neogótico que repousa maravilhosamente às margens do Rio Danúbio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Conclusion -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <div class="container text-center hidden-init fade-up">
+            <h2 class="massive-title">A Mente <span class="gradient-blue-purple">Húngara</span></h2>
+            <p class="footer-desc">
+                As criações húngaras não apenas refletem a inovação tecnológica, mas um modo profundo de entender as
+                necessidades humanas e aplicar uma elegância científica ímpar. Seja no espaço matemático de um Cubo
+                Mágico ou na ponta fluida de uma Esferográfica, a genialidade da Hungria permanece para sempre viva em
+                nossas mãos.
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Invenções da Hungria. Projeto Expositivo.</p>
+                <p class="flex-center">Desenvolvido com <span class="text-neon-purple animate-pulse">❤</span> para o
+                    Mundo</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="main.js"></script>
+    <script src="rubiks.js"></script>
+    <script src="map3d.js"></script>
+</body>
+
+</html>
